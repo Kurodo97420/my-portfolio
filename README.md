@@ -11,6 +11,7 @@ Site portfolio personnel réalisé uniquement en **HTML et CSS** (sans JavaScrip
 | Accueil | `index.html` | Nom, menu vers les autres pages, liens LinkedIn et GitHub |
 | À propos | `about.html` | Présentation du parcours et des objectifs |
 | Compétences et Expérience | `competences.html` | Domaines de compétences et expériences professionnelles |
+| Projets | `projets.html` | Deux projets Epitech : jeu vidéo en Java (libGDX) et job board (Flask, MySQL) |
 | Mon CV | `cv.html` | Téléchargement du CV au format PDF |
 | Contact | `contact.html` | Liens LinkedIn et GitHub, et formulaire de contact (en cours de développement) |
 
@@ -23,6 +24,7 @@ my-portfolio/
 ├── index.html          page d'accueil
 ├── about.html
 ├── competences.html
+├── projets.html
 ├── cv.html
 ├── contact.html
 ├── css/
