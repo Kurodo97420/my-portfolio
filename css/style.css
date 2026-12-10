@@ -289,6 +289,21 @@ textarea:focus-visible {
   margin-bottom: 4px;
 }
 
+/* un bloc projet (page Projets) : il contient plusieurs sous-titres, on les espace un peu plus */
+.project-block h3 {
+  margin-top: 20px;
+}
+
+/* un bout de code ou une commande écrit dans une phrase */
+.content-section code {
+  background: #15181d;
+  border: 1px solid #23262c;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: .9rem;
+  color: #e8e8ea;
+}
+
 /* la ligne violette avec l'entreprise et les dates */
 .experience-block .job-date {
   display: block;
@@ -311,6 +326,28 @@ textarea:focus-visible {
 /* ============================================
    PAGE CONTACT : formulaire
    ============================================ */
+
+/* les liens LinkedIn / GitHub de la page Contact (même style que sur l'accueil, alignés à gauche) */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contact-links a {
+  color: #e8e8ea;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 20px;
+  border: 1px solid #8062ff;
+  border-radius: 8px;
+}
+
+.contact-links a:hover {
+  background: #7656ff;
+  border-color: #7656ff;
+  color: #ffffff;
+}
 
 .contact-form {
   display: flex;
