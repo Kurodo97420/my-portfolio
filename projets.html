@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f12">
+<title>Projets — Claude Vidot | Portfolio</title>
+<meta name="description" content="Projets d'Epitech de Claude Vidot : un jeu vidéo en Java avec libGDX (moteur de combat, tests, UML) et un job board avec API Flask et base MySQL.">
+<meta name="author" content="Claude Vidot">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top-navigation">
+  <a href="index.html" class="home-link">← Retour à l'accueil</a>
+  <nav class="navigation-links" aria-label="Navigation principale">
+    <a href="about.html">À propos</a>
+    <a href="competences.html">Compétences et Expérience</a>
+    <a href="projets.html" class="active" aria-current="page">Projets</a>
+    <a href="cv.html">Mon CV</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="content-section wide-content-section">
+  <h1>Projets</h1>
+  <p>Voici deux projets réalisés à Epitech (MSc Pro). Pour chacun : le contexte, ce que j'ai fait, les technologies utilisées et ce que j'en ai retenu.</p>
+
+  <h2>Le Pisseur Fou — jeu vidéo en Java</h2>
+  <div class="experience-block project-block">
+    <span class="job-date">Projet Epitech T-JAV-501 — du 2 au 22 novembre 2026 — équipe de 4</span>
+
+    <h3>Contexte et objectif</h3>
+    <p>Le sujet demandait de créer un jeu en Java en respectant les principes de la programmation orientée objet, avec des schémas de conception (UML), des tests unitaires et une documentation. Notre équipe a réalisé un jeu d'enquête en vue de dessus, dans le style des anciens jeux Pokémon : le joueur explore une école, parle aux personnages et affronte des ennemis en combat au tour par tour pour trouver le coupable en deux jours de jeu.</p>
+
+    <h3>Ma part du projet</h3>
+    <p>Je me suis occupé du système de combat, des compétences et des ennemis :</p>
+    <ul>
+      <li>Conception et programmation du combat au tour par tour : ordre des tours selon la vitesse, attaques, objets, appel d'un allié, fuite, victoire et défaite</li>
+      <li>Compétences avec temps de recharge, attaques spéciales et effets d'état (poison, silence)</li>
+      <li>Ennemis de base et deux boss, avec une intelligence artificielle qui choisit l'attaque la plus forte disponible</li>
+      <li>Schéma UML du combat et explication de chaque classe</li>
+      <li>Tests unitaires de la logique de combat</li>
+    </ul>
+
+    <h3>Choix de conception</h3>
+    <p>J'ai utilisé plusieurs « design patterns » pour que le code reste simple à faire évoluer : Strategy pour l'intelligence artificielle des ennemis et les effets des alliés, Command pour chaque choix du menu de combat, Observer pour prévenir l'écran d'affichage sans que la logique en dépende, et Factory pour créer les ennemis à un seul endroit. Grâce à cette séparation, toute la logique de combat peut être testée sans lancer le jeu.</p>
+
+    <h3>Technologies et compétences</h3>
+    <div class="skills-list">
+      <span class="skill-badge">Java 17</span>
+      <span class="skill-badge">libGDX</span>
+      <span class="skill-badge">Gradle</span>
+      <span class="skill-badge">JUnit 5</span>
+      <span class="skill-badge">JaCoCo (couverture des tests)</span>
+      <span class="skill-badge">UML / PlantUML</span>
+      <span class="skill-badge">Javadoc</span>
+      <span class="skill-badge">Programmation orientée objet</span>
+      <span class="skill-badge">Design patterns</span>
+      <span class="skill-badge">Travail en équipe</span>
+    </div>
+
+    <h3>Ce que j'ai appris</h3>
+    <p>Séparer la logique du jeu de son affichage rend le code beaucoup plus facile à tester : les tests utilisent un hasard maîtrisé pour vérifier par exemple la fuite à 75 %. J'ai aussi appris à m'accorder avec mes trois coéquipiers sur des interfaces communes (combat, objets, écrans) pour que nos parties s'assemblent sans surprise. Le projet compte au total 166 tests unitaires.</p>
+
+    <h3>Liens</h3>
+    <p>Le code est dans un dépôt Epitech privé : il est disponible sur demande. Le jeu se lance avec une seule commande, <code>./gradlew lwjgl3:run</code>, expliquée dans le README du projet.</p>
+  </div>
+
+  <h2>Job Board — site d'offres d'emploi avec API</h2>
+  <div class="experience-block project-block">
+    <span class="job-date">Projet Epitech — réalisé en binôme pour le site, seul pour la base de données et l'API</span>
+
+    <h3>Contexte et objectif</h3>
+    <p>Les offres d'emploi sont dispersées sur de nombreux sites. Le sujet demandait de construire une solution complète : une base de données qui stocke les offres, une API qui permet de les gérer et de postuler, et un site web qui les affiche, avec une page d'administration.</p>
+
+    <h3>Ma part du projet</h3>
+    <ul>
+      <li>Conception de la base de données MySQL : rôles, utilisateurs, entreprises, catégories, offres et candidatures</li>
+      <li>Création de l'API avec Flask : lecture, création, modification et suppression des offres, et liste des candidatures d'une offre, avec les bons verbes HTTP et les bons codes de réponse</li>
+      <li>Branchement de la page d'administration sur l'API pour gérer les données</li>
+      <li>Mots de passe et clés secrètes rangés dans un fichier <code>.env</code> et non dans le code</li>
+      <li>Tests de l'API en local avec des requêtes <code>curl</code></li>
+    </ul>
+    <p>Pour la page d'accueil du site (maquette « NovaJob »), j'ai travaillé avec un camarade : il s'est occupé de la page d'accueil et moi de l'administration.</p>
+
+    <h3>Technologies et compétences</h3>
+    <div class="skills-list">
+      <span class="skill-badge">Python</span>
+      <span class="skill-badge">Flask</span>
+      <span class="skill-badge">MySQL</span>
+      <span class="skill-badge">SQL</span>
+      <span class="skill-badge">API REST</span>
+      <span class="skill-badge">HTML / JavaScript</span>
+      <span class="skill-badge">Tailwind CSS</span>
+      <span class="skill-badge">daisyUI</span>
+      <span class="skill-badge">Travail en binôme</span>
+    </div>
+
+    <h3>Ce que j'ai appris</h3>
+    <p>J'ai découvert comment un site, une API et une base de données communiquent entre eux : le site ne touche jamais directement à la base, tout passe par l'API. J'ai aussi appris à bien choisir les codes de réponse (200, 201, 400, 404) pour qu'une erreur soit compréhensible, et à garder les secrets hors du code.</p>
+
+    <h3>Liens</h3>
+    <p>Le code est dans un dépôt Epitech privé : il est disponible sur demande.</p>
+  </div>
+</section>
+</main>
+
+</body>
+</html>
